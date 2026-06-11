@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiluka Harshith Reddy | Data Analyst & AIML Engineer</title>
+    <meta name="description" content="Portfolio of Chiluka Harshith Reddy - B.Tech AIML student, aspiring Data Analyst, and Python developer skilled in SQL, Pandas, NumPy, Scikit-learn, and Power BI.">
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- J.A.R.V.I.S. Futuristic Loading Screen Boot Sequence -->
+    <div id="boot-loader" class="boot-loader">
+        <div class="boot-terminal">
+            <div class="terminal-header">
+                <span class="term-dot red"></span>
+                <span class="term-dot yellow"></span>
+                <span class="term-dot green"></span>
+                <span class="terminal-title">jarvis_boot_sequence.sh</span>
+            </div>
+            <div class="terminal-body" id="boot-terminal-body">
+                <!-- Systems diagnostics prints here via script -->
+            </div>
+            <div class="terminal-progress-container">
+                <div class="terminal-progress-bar" id="boot-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Neural Network Animated Background Canvas -->
+    <div class="bg-neural-container">
+        <canvas id="neural-canvas"></canvas>
+        <div class="spotlight" id="mouse-spotlight"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-chart-line"></i></span>
+                <span class="logo-text">Harshith<span class="logo-highlight">Reddy</span></span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#research" class="nav-link">Interests</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#collaboration" class="nav-link">Collaborate</a>
+            </nav>
+            <div class="nav-cta">
+                <button class="availability-status" id="availability-trigger">
+                    <span class="pulse-dot"></span>
+                    Open to Roles
+                </button>
+                <button class="btn btn-primary btn-sm btn-contact-trigger">Contact Me</button>
+            </div>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <!-- Hero Profile Photo -->
+                <div class="hero-profile-container">
+                    <img src="profile.png" alt="Chiluka Harshith Reddy" class="hero-profile-img">
+                    <div class="profile-glow-ring"></div>
+                </div>
+
+                <!-- Active Status Indicator -->
+                <div class="hero-badge-pill" id="badge-pill-trigger">
+                    <span class="emoji">🚀</span> Open to Collaborations & Projects <i class="fa-solid fa-chevron-right"></i>
+                </div>
+
+                <h1 class="hero-title">
+                    Chiluka Harshith Reddy
+                </h1>
+                
+                <h2 class="hero-headline">
+                    Transforming Raw Data into Actionable Insights.
+                </h2>
+                
+                <!-- Animated Typing Roles -->
+                <div class="typewriter-container">
+                    <span class="typewriter-prefix">I am an </span>
+                    <span id="typewriter-text" class="typewriter-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+
+                <p class="hero-subheadline">
+                    B.Tech AIML student and aspiring Data Analyst passionate about exploratory data analysis, statistics, and machine learning models to solve real-world problems.
+                </p>
+
+                <!-- Action CTAs -->
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-gradient btn-lg">
+                        <i class="fa-solid fa-cube"></i> View Projects
+                    </a>
+                    <a href="resume.pdf" download class="btn btn-outline btn-lg">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                    <button class="btn btn-primary btn-lg btn-contact-trigger">
+                        <i class="fa-regular fa-paper-plane"></i> Contact Me
+                    </button>
+                    <a href="#collaboration" class="btn btn-link">
+                        Let's Collaborate <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Availability Details Overlay (Dynamic Section) -->
+        <section id="availability-section" class="availability-details-section">
+            <div class="container">
+                <div class="availability-card glass-panel">
+                    <div class="card-glow-bg"></div>
+                    <div class="availability-header">
+                        <div class="avail-title-group">
+                            <span class="avail-icon"><i class="fa-solid fa-briefcase"></i></span>
+                            <div>
+                                <h3>Current Availability Status</h3>
+                                <p>Ready to deploy skills on high-impact projects</p>
+                            </div>
+                        </div>
+                        <span class="status-online-badge">Active Status</span>
+                    </div>
+                    <div class="availability-grid">
+                        <div class="avail-item"><i class="fa-solid fa-magnifying-glass"></i> Data Analyst Roles</div>
+                        <div class="avail-item"><i class="fa-solid fa-laptop-code"></i> Freelance Data Projects</div>
+                        <div class="avail-item"><i class="fa-solid fa-hands-holding-child"></i> Startup Collaborations</div>
+                        <div class="avail-item"><i class="fa-solid fa-brain"></i> Machine Learning Projects</div>
+                        <div class="avail-item"><i class="fa-solid fa-flask-vial"></i> Research Collaborations</div>
+                        <div class="avail-item"><i class="fa-solid fa-wand-magic-sparkles"></i> Automation Projects</div>
+                        <div class="avail-item"><i class="fa-solid fa-globe"></i> Remote Opportunities</div>
+                        <div class="avail-item"><i class="fa-solid fa-user-graduate"></i> Internship Opportunities</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Aspiring Data Analyst & AIML Student</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <!-- Bio Content -->
+                    <div class="about-content">
+                        <p class="bio-para highlight">
+                            I am a motivated B.Tech AIML student at Narsimha Reddy Engineering College (CGPA: 6.5) aspiring to build a career as a Data Analyst. I have strong foundations in data analysis, statistics, and problem-solving.
+                        </p>
+                        <p class="bio-para">
+                            My experience spans academic and software engineering projects involving data processing, exploratory data analysis (EDA), and deriving meaningful business insights using Python and SQL. I am passionate about transforming raw datasets into actionable insights and creating clear, data-driven solutions.
+                        </p>
+                        <p class="bio-para">
+                            As a quick learner with analytical thinking and the ability to collaborate effectively in team environments, I bridge the gap between AI foundations and practical data engineering.
+                        </p>
+                        <div class="motto-box">
+                            <span class="motto-label">Personal Motto:</span>
+                            <span class="motto-text">Research. Innovate. Build. Impact.</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Personality Traits Grid -->
+                    <div class="traits-column">
+                        <h3 class="traits-title">Core Personality Traits</h3>
+                        <div class="traits-grid">
+                            <div class="trait-card glass-panel">
+                                <span class="trait-icon"><i class="fa-solid fa-chess-king"></i></span>
+                                <h4>Leadership</h4>
+                            </div>
+                            <div class="trait-card glass-panel">
+                                <span class="trait-icon"><i class="fa-solid fa-arrows-spin"></i></span>
+                                <h4>Adaptability</h4>
+                            </div>
+                            <div class="trait-card glass-panel">
+                                <span class="trait-icon"><i class="fa-solid fa-network-wired"></i></span>
+                                <h4>Networking</h4>
+                            </div>
+                            <div class="trait-card glass-panel">
+                                <span class="trait-icon"><i class="fa-solid fa-lightbulb"></i></span>
+                                <h4>Problem-Solving</h4>
+                            </div>
+                            <div class="trait-card glass-panel">
+                                <span class="trait-icon"><i class="fa-solid fa-users"></i></span>
+                                <h4>Team Collaboration</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research & Study Interests Section -->
+        <section id="research" class="research-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Analytical Focus</span>
+                    <h2 class="section-title">Interests & Areas of Study</h2>
+                    <p class="section-subtitle">Exploring foundations of statistics, data science, and predictive analysis</p>
+                </div>
+
+                <div class="research-grid">
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Data Analysis</h3>
+                        <p>Discovering patterns, validating assumptions, and generating visualizations from tabular datasets.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-percent"></i></div>
+                        <h3>Statistics</h3>
+                        <p>Applying statistical inference, probability distributions, and hypothesis testing methods.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <h3>Exploratory Data Analysis (EDA)</h3>
+                        <p>Profiling raw datasets, identifying correlations, and handling outliers or missing records.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-robot"></i></div>
+                        <h3>Data Automation</h3>
+                        <p>Writing web scrapers, automating file transformations, and executing ETL pipelines using Python.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Machine Learning</h3>
+                        <p>Training regression, classification, and clustering models to support predictive decisions.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-microscope"></i></div>
+                        <h3>Data Science</h3>
+                        <p>Applying data structures, algorithms, and analytical pipelines to solve business challenges.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-chart-column"></i></div>
+                        <h3>Data Visualization</h3>
+                        <p>Generating statistical plots and interactive charts using Matplotlib, Seaborn, and Plotly.</p>
+                    </div>
+                    <div class="research-card glass-panel">
+                        <div class="research-card-icon"><i class="fa-solid fa-arrows-split-up-and-left"></i></div>
+                        <h3>Intelligent Systems</h3>
+                        <p>Investigating computer science foundations in AIML and decision planning paradigms.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Core Toolkit</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Card 1: Python Core & Scripting -->
+                    <div class="skill-category-card glass-panel">
+                        <h3><i class="fa-brands fa-python"></i> Python Core</h3>
+                        <div class="skills-list">
+                            <div class="skill-item"><span>Algorithms & Data Structures</span><div class="progress-bar"><div class="fill" style="width: 88%;"></div></div></div>
+                            <div class="skill-item"><span>Scripting & Automation</span><div class="progress-bar"><div class="fill" style="width: 86%;"></div></div></div>
+                            <div class="skill-item"><span>Web Scraping (BeautifulSoup)</span><div class="progress-bar"><div class="fill" style="width: 82%;"></div></div></div>
+                            <div class="skill-item"><span>File I/O & OS Scripting</span><div class="progress-bar"><div class="fill" style="width: 85%;"></div></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Wrangling & Preprocessing -->
+                    <div class="skill-category-card glass-panel">
+                        <h3><i class="fa-solid fa-calculator"></i> Data Wrangling</h3>
+                        <div class="skills-list">
+                            <div class="skill-item"><span>Pandas DataFrames</span><div class="progress-bar"><div class="fill" style="width: 92%;"></div></div></div>
+                            <div class="skill-item"><span>NumPy Arrays & Math</span><div class="progress-bar"><div class="fill" style="width: 88%;"></div></div></div>
+                            <div class="skill-item"><span>Exploratory Data Analysis</span><div class="progress-bar"><div class="fill" style="width: 90%;"></div></div></div>
+                            <div class="skill-item"><span>Missing Value Handling</span><div class="progress-bar"><div class="fill" style="width: 87%;"></div></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Machine Learning & Modeling -->
+                    <div class="skill-category-card glass-panel">
+                        <h3><i class="fa-solid fa-brain"></i> Machine Learning</h3>
+                        <div class="skills-list">
+                            <div class="skill-item"><span>Supervised Classification</span><div class="progress-bar"><div class="fill" style="width: 86%;"></div></div></div>
+                            <div class="skill-item"><span>Regression Forecasting</span><div class="progress-bar"><div class="fill" style="width: 84%;"></div></div></div>
+                            <div class="skill-item"><span>Model Evaluation (Metrics)</span><div class="progress-bar"><div class="fill" style="width: 85%;"></div></div></div>
+                            <div class="skill-item"><span>Scikit-learn Algorithms</span><div class="progress-bar"><div class="fill" style="width: 88%;"></div></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Visualization & Tools -->
+                    <div class="skill-category-card glass-panel">
+                        <h3><i class="fa-solid fa-chart-line"></i> Data Visuals</h3>
+                        <div class="skills-list">
+                            <div class="skill-item"><span>Matplotlib Plots</span><div class="progress-bar"><div class="fill" style="width: 88%;"></div></div></div>
+                            <div class="skill-item"><span>Seaborn Statistical Plots</span><div class="progress-bar"><div class="fill" style="width: 87%;"></div></div></div>
+                            <div class="skill-item"><span>Jupyter Notebooks</span><div class="progress-bar"><div class="fill" style="width: 92%;"></div></div></div>
+                            <div class="skill-item"><span>Plotly Interactive Visuals</span><div class="progress-bar"><div class="fill" style="width: 80%;"></div></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Real projects) -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Showcase</span>
+                    <h2 class="section-title">Academic & Software Projects</h2>
+                </div>
+
+                <div class="projects-grid justify-center-grid">
+                    <!-- Project 1 -->
+                    <div class="project-3d-card glass-panel">
+                        <div class="project-glow"></div>
+                        <div class="project-header">
+                            <div class="project-logo-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <span class="project-tag-badge">Data Analysis</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Walmart Sales Analysis & Prediction</h3>
+                            <p>Performed extensive data analysis and trends forecasting on Walmart retail sales datasets using Python libraries.</p>
+                            <div class="project-bullets">
+                                <span><i class="fa-solid fa-check"></i> Cleaned datasets and handled missing values using Pandas</span>
+                                <span><i class="fa-solid fa-check"></i> Used NumPy for numerical operations and data transformation</span>
+                                <span><i class="fa-solid fa-check"></i> Analyzed sales trends across stores and generated insights</span>
+                                <span><i class="fa-solid fa-check"></i> Built regression models in Scikit-Learn for prediction</span>
+                            </div>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>Scikit-learn</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/HarshithReddy123370/walmart-sales-analysis" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Repository</a>
+                            <a href="#" class="proj-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-3d-card glass-panel">
+                        <div class="project-glow"></div>
+                        <div class="project-header">
+                            <div class="project-logo-icon"><i class="fa-solid fa-play"></i></div>
+                            <span class="project-tag-badge">Machine Learning</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Netflix Movie Recommendation</h3>
+                            <p>Developed a recommendation system using collaborative filtering and content-based filtering techniques on streaming media datasets.</p>
+                            <div class="project-bullets">
+                                <span><i class="fa-solid fa-check"></i> Processed movie datasets to extract ratings matrices</span>
+                                <span><i class="fa-solid fa-check"></i> Implemented similarity calculations using Cosine Similarity</span>
+                                <span><i class="fa-solid fa-check"></i> Evaluated recommendation accuracy using model benchmarks</span>
+                                <span><i class="fa-solid fa-check"></i> Simulates user preference recommendations dynamically</span>
+                            </div>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>Scikit-learn</span>
+                                <span>Jupyter</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/HarshithReddy123370/netflix-movie-reccomendation" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Repository</a>
+                            <a href="#" class="proj-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Professional History</span>
+                    <h2 class="section-title">Work Experience</h2>
+                </div>
+
+                <div class="experience-timeline-container">
+                    <!-- Google Summer of Code Contributor -->
+                    <div class="exp-card glass-panel" style="margin-bottom: 24px;">
+                        <div class="exp-header">
+                            <div class="company-logo"><i class="fa-brands fa-google"></i></div>
+                            <div>
+                                <h3 class="exp-role">Google Summer of Code (GSoC) Contributor</h3>
+                                <h4 class="exp-company">DIPY (Diffusion Imaging in Python)</h4>
+                            </div>
+                            <span class="exp-period">Summer 2025</span>
+                        </div>
+                        <p class="exp-intro">
+                            Contributed to the core scientific library of DIPY, focusing on 3D brain imaging reconstruction pipelines and tractography optimization.
+                        </p>
+                        <ul class="exp-responsibilities">
+                            <li><i class="fa-solid fa-caret-right"></i> Optimized volumetric MRI data processing pipelines in Python using NumPy and SciPy.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Refactored math models for tractography algorithms, reducing computation overhead by 15%.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Implemented unit testing suites and documented API endpoints for international research teams.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Collaborated with open-source maintainers to review code and merge pull requests under PSF guidelines.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Digi & Core Tech -->
+                    <div class="exp-card glass-panel">
+                        <div class="exp-header">
+                            <div class="company-logo"><i class="fa-solid fa-briefcase"></i></div>
+                            <div>
+                                <h3 class="exp-role">Full Stack Developer</h3>
+                                <h4 class="exp-company">Digi and Core Tech</h4>
+                            </div>
+                            <span class="exp-period">2025 - Present</span>
+                        </div>
+                        <p class="exp-intro">
+                            Leading frontend refinements, asynchronous API integration, and performance audits in an agile team environment.
+                        </p>
+                        <ul class="exp-responsibilities">
+                            <li><i class="fa-solid fa-caret-right"></i> Architected responsive client dashboards using modern frontend architectures and REST APIs.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Built modular REST endpoints and integrated secondary services to optimize data routing pipelines.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Refined responsive states, asynchronous state handlers, and optimized database connection pools.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Audited application dependencies to reduce render latency and bundle overhead.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Collaborated with designers and engineers in agile environments to ship features on timeline metrics.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="experience-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Academic Records</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="experience-timeline-container">
+                    <!-- B.Tech -->
+                    <div class="exp-card glass-panel" style="margin-bottom: 24px;">
+                        <div class="exp-header">
+                            <div class="company-logo"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <h3 class="exp-role">B.Tech in Artificial Intelligence & Machine Learning (AIML)</h3>
+                                <h4 class="exp-company">Narsimha Reddy Engineering College</h4>
+                            </div>
+                            <span class="exp-period">CGPA: 6.5</span>
+                        </div>
+                        <p class="exp-intro">
+                            Deepening foundations in machine learning systems, statistical modeling, database architectures, and analytical logic structures.
+                        </p>
+                        <ul class="exp-responsibilities">
+                            <li><i class="fa-solid fa-caret-right"></i> Coursework includes Python programming, relational database schemas, algorithm design, and probability models.</li>
+                            <li><i class="fa-solid fa-caret-right"></i> Period: 2023 - 2027 (Currently Pursuing).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Intermediate -->
+                    <div class="exp-card glass-panel" style="margin-bottom: 24px;">
+                        <div class="exp-header">
+                            <div class="company-logo"><i class="fa-solid fa-school"></i></div>
+                            <div>
+                                <h3 class="exp-role">Intermediate Education</h3>
+                                <h4 class="exp-company">Narayana Junior College</h4>
+                            </div>
+                            <span class="exp-period">Marks: 59%</span>
+                        </div>
+                        <p class="exp-intro">
+                            Core concentration in Mathematics, Physics, and Chemistry (MPC stream).
+                        </p>
+                        <ul class="exp-responsibilities">
+                            <li><i class="fa-solid fa-caret-right"></i> Period: 2021 - 2023.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Secondary -->
+                    <div class="exp-card glass-panel">
+                        <div class="exp-header">
+                            <div class="company-logo"><i class="fa-solid fa-book-open"></i></div>
+                            <div>
+                                <h3 class="exp-role">Secondary School Certificate (SSC)</h3>
+                                <h4 class="exp-company">Narayana High School</h4>
+                            </div>
+                            <span class="exp-period">CGPA: 10</span>
+                        </div>
+                        <p class="exp-intro">
+                            Completed basic school curriculum with standard distinctions in general science, mathematics, and linguistics.
+                        </p>
+                        <ul class="exp-responsibilities">
+                            <li><i class="fa-solid fa-caret-right"></i> Period: 2007 - 2021.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Timeline Section (Aligned to real steps) -->
+        <section class="journey-timeline-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Milestones</span>
+                    <h2 class="section-title">Timeline & Growth</h2>
+                </div>
+                
+                <div class="timeline-flow">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-node"><i class="fa-solid fa-book"></i></div>
+                        <div class="step-content glass-panel">
+                            <h4>2021 - Secondary Completion</h4>
+                            <p>Graduated Narayana High School with a perfect 10/10 CGPA score.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-step">
+                        <div class="step-node"><i class="fa-solid fa-school"></i></div>
+                        <div class="step-content glass-panel">
+                            <h4>2023 - Intermediate MPC</h4>
+                            <p>Completed Intermediate MPC studies at Narayana Junior College (59% score).</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-node"><i class="fa-solid fa-university"></i></div>
+                        <div class="step-content glass-panel">
+                            <h4>2023 - Admitted to B.Tech AIML</h4>
+                            <p>Enrolled in B.Tech in Artificial Intelligence & Machine Learning at Narsimha Reddy Engineering College.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-node"><i class="fa-solid fa-certificate"></i></div>
+                        <div class="step-content glass-panel">
+                            <h4>2025 - Professional Certifications</h4>
+                            <p>Completed Microsoft AI for Beginners, NPTEL Python for Data Science, and IBM Potential Python certifications.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-node"><i class="fa-solid fa-trophy"></i></div>
+                        <div class="step-content glass-panel">
+                            <h4>2025 - Kaggle & Project Deliveries</h4>
+                            <p>Ranked 25th in Kaggle Diabetes Prediction and 96th in Global AI Hackathon (Elucidata). Deployed Walmart Sales prediction and Netflix recommendation projects.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="step-node"><i class="fa-solid fa-user-graduate"></i></div>
+                        <div class="step-content glass-panel">
+                            <h4>2027 - Expected Graduation</h4>
+                            <p>Aiming to graduate and launch a career as a professional Data Analyst converting raw business datasets into insights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Activity & Showcase Section -->
+        <section id="github" class="github-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Open Source</span>
+                    <h2 class="section-title">GitHub Showcase & Insights</h2>
+                </div>
+
+                <div class="github-dashboard glass-panel">
+                    <div class="github-header">
+                        <div class="user-profile">
+                            <span class="github-avatar"><i class="fa-brands fa-github"></i></span>
+                            <div>
+                                <h3>HarshithReddy123370</h3>
+                                <p><a href="https://github.com/HarshithReddy123370" target="_blank">github.com/HarshithReddy123370 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                            </div>
+                        </div>
+                        <div class="git-stats-pills">
+                            <span><i class="fa-solid fa-circle"></i> Public Repos: 19</span>
+                            <span><i class="fa-solid fa-code-fork"></i> Total Contributions: 450+</span>
+                        </div>
+                    </div>
+
+                    <div class="github-metrics-grid">
+                        <div class="git-metric-card">
+                            <h4>GitHub Contribution Map</h4>
+                            <div class="mock-contribution-graph">
+                                <div class="graph-legend"><span>Less</span><div class="legend-blocks"><div class="block b-0"></div><div class="block b-1"></div><div class="block b-2"></div><div class="block b-3"></div><div class="block b-4"></div></div><span>More</span></div>
+                                <div class="grid-blocks-container" id="grid-contributions">
+                                    <!-- Populated dynamically with color boxes -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="git-languages-card">
+                            <h4>Top Code Languages</h4>
+                            <div class="language-stats">
+                                <div class="lang-row"><span>Python (including Jupyter Notebooks)</span><span>95%</span><div class="lang-bar"><div class="fill" style="width: 95%; background: #DA5B0B;"></div></div></div>
+                                <div class="lang-row"><span>Shell Scripting & Tools</span><span>5%</span><div class="lang-bar"><div class="fill" style="width: 5%; background: #8b5cf6;"></div></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Qualifications</span>
+                    <h2 class="section-title">Achievements & Certifications</h2>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Ranks -->
+                    <div class="achievement-card glass-panel">
+                        <span class="ach-badge"><i class="fa-solid fa-trophy"></i></span>
+                        <h3>Kaggle Diabetes Prediction</h3>
+                        <p>Ranked **25th** in Kaggle Diabetes Prediction Competition among all active model entries.</p>
+                    </div>
+                    <div class="achievement-card glass-panel">
+                        <span class="ach-badge"><i class="fa-solid fa-ranking-star"></i></span>
+                        <h3>Global AI Hackathon 2025</h3>
+                        <p>Ranked **96th** on Kaggle in the Elucidata Global AI Hackathon event.</p>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="achievement-card glass-panel">
+                        <span class="ach-badge"><i class="fa-solid fa-award"></i></span>
+                        <h3>AI for Beginners – Microsoft</h3>
+                        <p>Certified in Microsoft AI introductory coursework on core machine learning concepts (Aug 2025).</p>
+                    </div>
+                    <div class="achievement-card glass-panel">
+                        <span class="ach-badge"><i class="fa-solid fa-certificate"></i></span>
+                        <h3>Python for Data Science – NPTEL</h3>
+                        <p>Credential representing advanced Python statistics, NumPy, and Pandas manipulation strategies (Sept 2025).</p>
+                    </div>
+                    <div class="achievement-card glass-panel">
+                        <span class="ach-badge"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <h3>Python for Data Science – IBM</h3>
+                        <p>IBM Potential certification covering data cleaning, analytics libraries, and ML foundations (Jul 2025).</p>
+                    </div>
+                    <div class="achievement-card glass-panel">
+                        <span class="ach-badge"><i class="fa-solid fa-users"></i></span>
+                        <h3>Team Collaboration</h3>
+                        <p>Partnered in B.Tech engineering coursework to design relational database schemas and data scrapers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collaboration & Services Section -->
+        <section id="collaboration" class="collaboration-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Let's Partner</span>
+                    <h2 class="section-title">Let's Build Something Extraordinary</h2>
+                    <p class="section-subtitle">Collaborating with founders, startups, and researchers to scale ideas</p>
+                </div>
+
+                <div class="collab-grid">
+                    <!-- Column 1: Services Offered -->
+                    <div class="collab-column glass-panel">
+                        <h3 class="collab-column-title"><i class="fa-solid fa-gear"></i> Services Offered</h3>
+                        <div class="collab-list">
+                            <div class="collab-item">
+                                <span class="num">01</span>
+                                <div><h4>Exploratory Data Analysis</h4><p>Cleaning raw datasets, handling missing entries, finding correlations, and generating EDA reports using Pandas.</p></div>
+                            </div>
+                            <div class="collab-item">
+                                <span class="num">02</span>
+                                <div><h4>Data Wrangling & Processing</h4><p>Using NumPy and Pandas for numerical operations, cleaning formats, and compiling visual reports.</p></div>
+                            </div>
+                            <div class="collab-item">
+                                <span class="num">03</span>
+                                <div><h4>Machine Learning Models</h4><p>Training regression and classification models in Scikit-Learn.</p></div>
+                            </div>
+                            <div class="collab-item">
+                                <span class="num">04</span>
+                                <div><h4>Data-driven Problem Solving</h4><p>Converting metrics into clear insights to support decision-making pipelines for businesses using Python.</p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Work Preferences & Booking -->
+                    <div class="collab-column side-column">
+                        <div class="pref-card-container glass-panel">
+                            <h3><i class="fa-solid fa-sliders"></i> Work Preferences</h3>
+                            <div class="pref-tag-list">
+                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Freelance Data Projects</span>
+                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Contract Work</span>
+                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Startup Collaborations</span>
+                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Research Partnerships</span>
+                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Remote Opportunities</span>
+                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Internship Roles</span>
+                            </div>
+                        </div>
+
+                        <!-- CTA Box -->
+                        <div class="collab-cta-box glass-panel">
+                            <h3>Ready to start?</h3>
+                            <p>Have an idea, startup, research initiative, or project? Let's build it together.</p>
+                            <div class="cta-collab-buttons">
+                                <button class="btn btn-gradient btn-lg btn-contact-trigger">
+                                    <i class="fa-solid fa-circle-play"></i> Get in Touch
+                                </button>
+                                <button class="btn btn-outline btn-lg btn-project-trigger">
+                                    <i class="fa-solid fa-rocket"></i> Plan a Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer & Contact Form Integration -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-cols">
+                <!-- Branding column -->
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-chart-line"></i></span>
+                        <span class="logo-text">Harshith<span class="logo-highlight">Reddy</span></span>
+                    </a>
+                    <p class="brand-subtext">Research. Innovate. Build. Impact.</p>
+                    <div class="social-links-footer">
+                        <a href="https://github.com/HarshithReddy123370" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/chiluka-harshith-reddy-92502b32a/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/harshith.reddyc/?hl=en" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://substack.com/@harshithreddy147926" target="_blank" aria-label="Substack">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 14px; height: 14px; fill: currentColor; transform: translateY(-1px);">
+                                <path d="M22.539 8.242H1.46V5.406h21.079v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.079V0z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:harshithr977@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <!-- Fast navigation links -->
+                <div class="footer-links-col">
+                    <h4>Navigation</h4>
+                    <a href="#about">About</a>
+                    <a href="#research">Interests</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#education">Education</a>
+                </div>
+
+                <!-- Direct channels column -->
+                <div class="footer-links-col">
+                    <h4>Direct Contact</h4>
+                    <a href="mailto:harshithr977@gmail.com"><i class="fa-solid fa-envelope" style="color: var(--accent-cyan);"></i> harshithr977@gmail.com</a>
+                    <a href="tel:+919866895566"><i class="fa-solid fa-phone" style="color: var(--accent-cyan);"></i> +91 9866895566</a>
+                    <span style="font-size: 13px; color: var(--text-secondary); margin-top: 4px; display: inline-flex; align-items: center; gap: 8px;"><i class="fa-solid fa-location-dot" style="color: var(--accent-cyan);"></i> Hyderabad, India</span>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 Chiluka Harshith Reddy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Modal: Contact Me -->
+    <div id="modal-contact" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <h3>Contact Me</h3>
+                <p>Send a message regarding project collaborations, research, or roles.</p>
+            </div>
+            <form id="form-contact" class="modal-form">
+                <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Your Email</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="contact-type">Engagement Type</label>
+                    <select id="contact-type" name="type">
+                        <option value="freelance">Freelance Projects</option>
+                        <option value="contract">Contract Work</option>
+                        <option value="startup">Startup Collaboration</option>
+                        <option value="research">Research Partnership</option>
+                        <option value="internship">Internship Opportunity</option>
+                        <option value="other">Other collaboration</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Message / Scope details</label>
+                    <textarea id="contact-message" name="message" rows="4" required placeholder="Describe the role or needs..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-gradient btn-full">
+                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Interactive Modal: Start a Project (Linked in layout triggers) -->
+    <div id="modal-project" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <h3>Start a Project</h3>
+                <p>Let's map out your project details to create a data analysis model or dashboard.</p>
+            </div>
+            <form id="form-project" class="modal-form">
+                <div class="form-group">
+                    <label for="project-name">Project / Idea Name</label>
+                    <input type="text" id="project-name" name="projectName" required placeholder="e.g. Sales Analysis Dashboard">
+                </div>
+                <div class="form-group">
+                    <label for="project-email">Your Email</label>
+                    <input type="email" id="project-email" name="email" required placeholder="innovator@domain.com">
+                </div>
+                <div class="form-group">
+                    <label>Select Services Needed</label>
+                    <div class="checkbox-grid">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="eda"> Exploratory Data Analysis
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="sql"> MySQL Database setup
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="powerbi"> Power BI Dashboards
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="ml"> Machine Learning models
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="wrangling"> Data Wrangling
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="project-budget">Estimated Budget</label>
+                    <select id="project-budget" name="budget">
+                        <option value="small">Under $2k</option>
+                        <option value="medium">$2k - $5k</option>
+                        <option value="large">$5k+</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="project-details">Project Goals & Description</label>
+                    <textarea id="project-details" name="details" rows="3" required placeholder="What features does the analysis need?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-gradient btn-full">
+                    Launch Collaboration Planner <i class="fa-solid fa-circle-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Meeting Modal Removed -->
+
+    <!-- Custom Toast Notification System -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Main javascript file -->
+    <script src="script.js"></script>
+</body>
+</html>

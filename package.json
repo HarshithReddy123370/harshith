@@ -1,0 +1,12 @@
+{
+  "name": "harshith-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio for Harshith",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx browser-sync start --server --files \"*.html, *.css, *.js\""
+  },
+  "keywords": [],
+  "author": "Harshith",
+  "license": "ISC"
+}
