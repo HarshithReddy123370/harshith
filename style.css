@@ -950,6 +950,35 @@ button, input, textarea, select {
     justify-content: center;
 }
 
+.skills-extra-tools {
+    margin-top: 22px;
+    padding: 18px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.skills-extra-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.skills-extra-label i {
+    color: var(--accent-cyan);
+}
+
+.skills-extra-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .skill-category-card {
     padding: 32px;
 }
@@ -1163,6 +1192,240 @@ button, input, textarea, select {
     box-shadow: 0 15px 35px -10px rgba(139, 92, 246, 0.25);
 }
 
+
+/* ==========================================================================
+   Education Section
+   ========================================================================== */
+
+.education-section {
+    padding: 100px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.edu-timeline {
+    position: relative;
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.edu-timeline-rail {
+    position: absolute;
+    top: 24px;
+    bottom: 24px;
+    left: 23px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        var(--accent-cyan) 0%,
+        var(--accent-violet) 52%,
+        var(--accent-emerald) 100%
+    );
+    opacity: 0.45;
+    z-index: 1;
+}
+
+.edu-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    z-index: 2;
+}
+
+.edu-node {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--bg-dark);
+    border: 2px solid rgba(6, 182, 212, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-cyan);
+    font-size: 17px;
+    flex-shrink: 0;
+    margin-top: 18px;
+    transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+    box-shadow: 0 0 18px rgba(6, 182, 212, 0.18);
+}
+
+.edu-item--active .edu-node {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 22px rgba(6, 182, 212, 0.35);
+}
+
+.edu-node--emerald {
+    border-color: rgba(16, 185, 129, 0.6);
+    color: var(--accent-emerald);
+    box-shadow: 0 0 18px rgba(16, 185, 129, 0.18);
+}
+
+.edu-card {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 32px;
+    position: relative;
+    border-color: rgba(255, 255, 255, 0.06);
+}
+
+.edu-item:hover .edu-card {
+    border-color: rgba(6, 182, 212, 0.38);
+    background: var(--bg-card-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 36px -14px rgba(6, 182, 212, 0.22);
+}
+
+.edu-item:hover .edu-node {
+    transform: scale(1.08);
+    border-color: var(--accent-violet);
+    color: var(--accent-violet);
+    box-shadow: 0 0 24px rgba(139, 92, 246, 0.4);
+}
+
+.edu-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 16px;
+}
+
+.edu-title-group {
+    min-width: 0;
+}
+
+.edu-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.edu-status--active {
+    color: var(--accent-emerald);
+}
+
+.edu-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent-emerald);
+    box-shadow: 0 0 10px var(--accent-emerald);
+    animation: eduPulse 2s ease-in-out infinite;
+}
+
+@keyframes eduPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+}
+
+.edu-degree {
+    font-size: 21px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.edu-institution {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--accent-cyan);
+}
+
+.edu-institution i {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.edu-sep {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.edu-badges {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.edu-date-badge,
+.edu-score-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 13px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.edu-date-badge {
+    color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.edu-score-badge {
+    color: var(--accent-cyan);
+    background: rgba(6, 182, 212, 0.09);
+    border: 1px solid rgba(6, 182, 212, 0.28);
+}
+
+.edu-score-badge--violet {
+    color: #c4b5fd;
+    background: rgba(139, 92, 246, 0.1);
+    border-color: rgba(139, 92, 246, 0.28);
+}
+
+.edu-score-badge--emerald {
+    color: var(--accent-emerald);
+    background: rgba(16, 185, 129, 0.1);
+    border-color: rgba(16, 185, 129, 0.3);
+}
+
+.edu-desc {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    line-height: 1.65;
+    margin-bottom: 18px;
+}
+
+.edu-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.edu-tag {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 5px 12px;
+    border-radius: 100px;
+    transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.edu-item:hover .edu-tag {
+    border-color: rgba(255, 255, 255, 0.14);
+}
 
 /* ==========================================================================
    Timeline / Journey Section
@@ -2003,8 +2266,10 @@ button, input, textarea, select {
 }
 
 .toast-success { border-left-color: var(--accent-emerald); }
+.toast-error { border-left-color: #ef4444; }
 .toast-icon { font-size: 20px; }
 .toast-success .toast-icon { color: var(--accent-emerald); }
+.toast-error .toast-icon { color: #ef4444; }
 .toast-message { font-size: 13px; font-weight: 500; line-height: 1.4; }
 
 @keyframes toastSlideIn {
@@ -2036,6 +2301,7 @@ button, input, textarea, select {
     .timeline-line { left: 30px; }
     .step-node { width: 40px; height: 40px; }
     .timeline-flow { gap: 36px; }
+    .achievements-grid { grid-template-columns: repeat(2, 1fr); }
     .collab-grid { grid-template-columns: 1fr; }
     .footer-cols { grid-template-columns: 1fr; gap: 40px; }
 }
@@ -2100,6 +2366,13 @@ button, input, textarea, select {
     .timeline-line { left: 20px; }
     .timeline-step { gap: 20px; }
     .step-node { width: 36px; height: 36px; font-size: 13px; }
+    .edu-timeline-rail { left: 19px; }
+    .edu-item { gap: 16px; }
+    .edu-node { width: 40px; height: 40px; font-size: 14px; margin-top: 16px; }
+    .edu-card { padding: 22px 20px; }
+    .edu-card-header { flex-direction: column; gap: 14px; }
+    .edu-badges { flex-direction: row; flex-wrap: wrap; align-items: center; }
+    .edu-degree { font-size: 18px; }
     .availability-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -2107,6 +2380,7 @@ button, input, textarea, select {
     .hero-title { font-size: 38px; }
     .availability-grid { grid-template-columns: 1fr; }
     .research-grid { grid-template-columns: 1fr; }
+    .achievements-grid { grid-template-columns: 1fr; }
     .traits-grid { grid-template-columns: 1fr; }
     .modal-card { padding: 24px; }
 }

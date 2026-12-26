@@ -11,8 +11,8 @@ Welcome to the repository for my professional personal portfolio website. This p
 *   **J.A.R.V.I.S. System Boot Sequence**: A simulated developer diagnostics terminal loader that verifies system integrity and memory diagnostics on first entry (cached via `sessionStorage` for instant load on return visits).
 *   **HTML5 Neural Network Background**: Interactive floating nodes on a canvas background that connect dynamically and drift away from the cursor's coordinate radius.
 *   **3D Perspective Tilt Cards**: Project showcase cards that rotate in 3D space (`transform-style: preserve-3d`) with an interior specular shine reflecting cursor movements.
-*   **Data Analyst Profile Alignment**: 4 detailed skill categories (Python Core, Data Wrangling, Machine Learning, and Data Visuals) focusing exclusively on Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, and Plotly.
-*   **Professional Work & Education Timelines**: Complete track of coursework, SSC, MPC, and B.Tech academic records.
+*   **Data Analyst Profile Alignment**: 4 detailed skill categories (Python Core, Data Wrangling, Machine Learning, and Data Visuals) plus Databases & BI Tools covering Python, SQL, MySQL, Power BI, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, and Plotly.
+*   **Education & Growth Timelines**: Dedicated education timeline covering SSC, MPC, and B.Tech records alongside a chronological growth timeline.
 *   **Integrated Social Media & Publishing Profiles**: Quick direct access to LinkedIn, GitHub, Instagram, and Substack newsletters in the footer.
 *   **AJAX Contact Form & Spec Planner**: Fully integrated forms communicating asynchronously with FormSubmit.co, generating local toast alerts.
 
@@ -49,7 +49,7 @@ Make sure you have [Node.js](https://nodejs.org/) installed.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/HarshithReddy123370/portfolio.git
+git clone https://github.com/HarshithReddy123370/harshith.git
 cd harshith
 ```
 

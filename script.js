@@ -86,6 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================================================
     function initTypewriter() {
         const typewriterElement = document.getElementById('typewriter-text');
+        const prefixElement = document.getElementById('typewriter-prefix');
         const roles = [
             "Data Analyst",
             "AIML Student",
@@ -101,10 +102,19 @@ document.addEventListener('DOMContentLoaded', () => {
         let erasingDelay = 60;
         let nextWordDelay = 1800;
 
+        function updatePrefix(word) {
+            if (!prefixElement) return;
+            const startsWithVowelSound = /^[AEIOU]/i.test(word);
+            prefixElement.textContent = startsWithVowelSound ? 'I am an ' : 'I am a ';
+        }
+
         function type() {
             if (!typewriterElement) return;
             
             const currentWord = roles[wordIndex];
+            if (charIndex === 0 && !isDeleting) {
+                updatePrefix(currentWord);
+            }
             if (isDeleting) {
                 typewriterElement.textContent = currentWord.substring(0, charIndex - 1);
                 charIndex--;
@@ -127,6 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(type, typingDelay);
         }
 
+        updatePrefix(roles[0]);
         setTimeout(type, 800);
     }
 
@@ -425,8 +436,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Scheduler simulation logic removed
-
     // ==========================================================================
     // TOAST NOTIFICATIONS
     // ==========================================================================
@@ -440,11 +449,19 @@ document.addEventListener('DOMContentLoaded', () => {
         
         let iconClass = 'fa-solid fa-circle-check';
         if (type === 'error') iconClass = 'fa-solid fa-circle-xmark';
-        
-        toast.innerHTML = `
-            <div class="toast-icon"><i class="${iconClass}"></i></div>
-            <div class="toast-message">${message}</div>
-        `;
+
+        const iconWrap = document.createElement('div');
+        iconWrap.className = 'toast-icon';
+        const icon = document.createElement('i');
+        icon.className = iconClass;
+        iconWrap.appendChild(icon);
+
+        const msgEl = document.createElement('div');
+        msgEl.className = 'toast-message';
+        msgEl.textContent = message;
+
+        toast.appendChild(iconWrap);
+        toast.appendChild(msgEl);
 
         toastContainer.appendChild(toast);
 

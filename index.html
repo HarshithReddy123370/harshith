@@ -52,18 +52,18 @@
                 <a href="#research" class="nav-link">Interests</a>
                 <a href="#skills" class="nav-link">Skills</a>
                 <a href="#projects" class="nav-link">Projects</a>
-                <a href="#achievements" class="nav-link">Achievements</a>
                 <a href="#education" class="nav-link">Education</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
                 <a href="#collaboration" class="nav-link">Collaborate</a>
             </nav>
             <div class="nav-cta">
-                <button class="availability-status" id="availability-trigger">
+                <button type="button" class="availability-status" id="availability-trigger">
                     <span class="pulse-dot"></span>
                     Open to Roles
                 </button>
-                <button class="btn btn-primary btn-sm btn-contact-trigger">Contact Me</button>
+                <button type="button" class="btn btn-primary btn-sm btn-contact-trigger">Contact Me</button>
             </div>
-            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+            <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
@@ -94,7 +94,7 @@
                 
                 <!-- Animated Typing Roles -->
                 <div class="typewriter-container">
-                    <span class="typewriter-prefix">I am an </span>
+                    <span id="typewriter-prefix" class="typewriter-prefix">I am a </span>
                     <span id="typewriter-text" class="typewriter-text"></span>
                     <span class="cursor">|</span>
                 </div>
@@ -111,7 +111,7 @@
                     <a href="resume.pdf" download class="btn btn-outline btn-lg">
                         <i class="fa-solid fa-download"></i> Download Resume
                     </a>
-                    <button class="btn btn-primary btn-lg btn-contact-trigger">
+                    <button type="button" class="btn btn-primary btn-lg btn-contact-trigger">
                         <i class="fa-regular fa-paper-plane"></i> Contact Me
                     </button>
                     <a href="#collaboration" class="btn btn-link">
@@ -313,6 +313,18 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="skills-extra-tools glass-panel">
+                    <span class="skills-extra-label"><i class="fa-solid fa-database"></i> Databases &amp; BI Tools</span>
+                    <div class="skills-extra-pills">
+                        <span class="edu-tag">SQL</span>
+                        <span class="edu-tag">MySQL</span>
+                        <span class="edu-tag">Power BI</span>
+                        <span class="edu-tag">Git &amp; GitHub</span>
+                        <span class="edu-tag">Flask</span>
+                        <span class="edu-tag">OpenCV</span>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -339,7 +351,7 @@
                                 <span><i class="fa-solid fa-check"></i> Cleaned datasets and handled missing values using Pandas</span>
                                 <span><i class="fa-solid fa-check"></i> Used NumPy for numerical operations and data transformation</span>
                                 <span><i class="fa-solid fa-check"></i> Analyzed sales trends across stores and generated insights</span>
-                                <span><i class="fa-solid fa-check"></i> Built regression models in Scikit-Learn for prediction</span>
+                                <span><i class="fa-solid fa-check"></i> Built regression models in Scikit-learn for prediction</span>
                             </div>
                             <div class="project-tech">
                                 <span>Python</span>
@@ -349,8 +361,7 @@
                             </div>
                         </div>
                         <div class="project-footer">
-                            <a href="https://github.com/HarshithReddy123370/walmart-sales-analysis" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Repository</a>
-                            <a href="#" class="proj-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            <a href="https://github.com/HarshithReddy123370/walmart-sales-analysis" target="_blank" rel="noopener noreferrer" class="proj-link live"><i class="fa-brands fa-github"></i> View Repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
 
@@ -379,8 +390,7 @@
                             </div>
                         </div>
                         <div class="project-footer">
-                            <a href="https://github.com/HarshithReddy123370/netflix-movie-reccomendation" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Repository</a>
-                            <a href="#" class="proj-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            <a href="https://github.com/HarshithReddy123370/netflix-movie-reccomendation" target="_blank" rel="noopener noreferrer" class="proj-link live"><i class="fa-brands fa-github"></i> View Repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
 
@@ -407,8 +417,7 @@
                             </div>
                         </div>
                         <div class="project-footer">
-                            <a href="https://github.com/HarshithReddy123370/music-recommendation" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Repository</a>
-                            <a href="#" class="proj-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            <a href="https://github.com/HarshithReddy123370/music-recommendation" target="_blank" rel="noopener noreferrer" class="proj-link live"><i class="fa-brands fa-github"></i> View Repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
 
@@ -435,8 +444,7 @@
                             </div>
                         </div>
                         <div class="project-footer">
-                            <a href="https://github.com/HarshithReddy123370/asl-interpreter-" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Repository</a>
-                            <a href="#" class="proj-link live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            <a href="https://github.com/HarshithReddy123370/asl-interpreter-" target="_blank" rel="noopener noreferrer" class="proj-link live"><i class="fa-brands fa-github"></i> View Repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
                 </div>
@@ -445,112 +453,133 @@
 
 
         <!-- Education Section -->
-        <section id="education" class="experience-section">
+        <section id="education" class="education-section">
             <div class="container">
                 <div class="section-heading text-center">
                     <span class="section-tag">Academic Records</span>
                     <h2 class="section-title">Education</h2>
+                    <p class="section-subtitle">Academic foundation in artificial intelligence, mathematics, and computing</p>
                 </div>
 
-                <div class="experience-timeline-container">
+                <div class="edu-timeline">
+                    <div class="edu-timeline-rail" aria-hidden="true"></div>
+
                     <!-- B.Tech -->
-                    <div class="exp-card glass-panel" style="margin-bottom: 24px;">
-                        <div class="exp-header">
-                            <div class="company-logo"><i class="fa-solid fa-graduation-cap"></i></div>
-                            <div>
-                                <h3 class="exp-role">B.Tech in Artificial Intelligence & Machine Learning (AIML)</h3>
-                                <h4 class="exp-company">Narsimha Reddy Engineering College</h4>
-                            </div>
-                            <span class="exp-period">CGPA: 6.5</span>
+                    <article class="edu-item edu-item--active">
+                        <div class="edu-node" aria-hidden="true">
+                            <i class="fa-solid fa-graduation-cap"></i>
                         </div>
-                        <p class="exp-intro">
-                            Deepening foundations in machine learning systems, statistical modeling, database architectures, and analytical logic structures.
-                        </p>
-                        <ul class="exp-responsibilities">
-                            <li><i class="fa-solid fa-caret-right"></i> Coursework includes Python programming, relational database schemas, algorithm design, and probability models.</li>
-                            <li><i class="fa-solid fa-caret-right"></i> Period: 2023 - 2027 (Currently Pursuing).</li>
-                        </ul>
-                    </div>
+                        <div class="edu-card glass-panel">
+                            <div class="edu-card-header">
+                                <div class="edu-title-group">
+                                    <span class="edu-status edu-status--active">
+                                        <span class="edu-status-dot"></span> Pursuing
+                                    </span>
+                                    <h3 class="edu-degree">B.Tech in Artificial Intelligence &amp; Machine Learning (AIML)</h3>
+                                    <p class="edu-institution">
+                                        <i class="fa-solid fa-building-columns"></i>
+                                        Narsimha Reddy Engineering College
+                                        <span class="edu-sep">•</span>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Hyderabad, India
+                                    </p>
+                                </div>
+                                <div class="edu-badges">
+                                    <span class="edu-date-badge">
+                                        <i class="fa-regular fa-calendar"></i> 2023 – 2027
+                                    </span>
+                                    <span class="edu-score-badge">
+                                        <i class="fa-solid fa-award"></i> CGPA: 6.5
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="edu-desc">
+                                Building strong foundations in machine learning systems, statistical modeling, relational database architectures, and analytical problem-solving.
+                            </p>
+                            <div class="edu-tags">
+                                <span class="edu-tag">Python Programming</span>
+                                <span class="edu-tag">Relational Databases</span>
+                                <span class="edu-tag">Algorithm Design</span>
+                                <span class="edu-tag">Probability &amp; Modeling</span>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- Intermediate -->
-                    <div class="exp-card glass-panel" style="margin-bottom: 24px;">
-                        <div class="exp-header">
-                            <div class="company-logo"><i class="fa-solid fa-school"></i></div>
-                            <div>
-                                <h3 class="exp-role">Intermediate Education</h3>
-                                <h4 class="exp-company">Narayana Junior College</h4>
-                            </div>
-                            <span class="exp-period">Marks: 59%</span>
+                    <article class="edu-item">
+                        <div class="edu-node" aria-hidden="true">
+                            <i class="fa-solid fa-school"></i>
                         </div>
-                        <p class="exp-intro">
-                            Core concentration in Mathematics, Physics, and Chemistry (MPC stream).
-                        </p>
-                        <ul class="exp-responsibilities">
-                            <li><i class="fa-solid fa-caret-right"></i> Period: 2021 - 2023.</li>
-                        </ul>
-                    </div>
+                        <div class="edu-card glass-panel">
+                            <div class="edu-card-header">
+                                <div class="edu-title-group">
+                                    <span class="edu-status">Completed</span>
+                                    <h3 class="edu-degree">Intermediate Education (MPC)</h3>
+                                    <p class="edu-institution">
+                                        <i class="fa-solid fa-building-columns"></i>
+                                        Narayana Junior College
+                                        <span class="edu-sep">•</span>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Hyderabad, India
+                                    </p>
+                                </div>
+                                <div class="edu-badges">
+                                    <span class="edu-date-badge">
+                                        <i class="fa-regular fa-calendar"></i> 2021 – 2023
+                                    </span>
+                                    <span class="edu-score-badge edu-score-badge--violet">
+                                        <i class="fa-solid fa-chart-simple"></i> 59%
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="edu-desc">
+                                Core concentration in the MPC stream with focus on analytical reasoning and quantitative fundamentals.
+                            </p>
+                            <div class="edu-tags">
+                                <span class="edu-tag">Mathematics</span>
+                                <span class="edu-tag">Physics</span>
+                                <span class="edu-tag">Chemistry</span>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- Secondary -->
-                    <div class="exp-card glass-panel">
-                        <div class="exp-header">
-                            <div class="company-logo"><i class="fa-solid fa-book-open"></i></div>
-                            <div>
-                                <h3 class="exp-role">Secondary School Certificate (SSC)</h3>
-                                <h4 class="exp-company">Narayana High School</h4>
-                            </div>
-                            <span class="exp-period">CGPA: 10</span>
+                    <article class="edu-item">
+                        <div class="edu-node edu-node--emerald" aria-hidden="true">
+                            <i class="fa-solid fa-book-open"></i>
                         </div>
-                        <p class="exp-intro">
-                            Completed basic school curriculum with standard distinctions in general science, mathematics, and linguistics.
-                        </p>
-                        <ul class="exp-responsibilities">
-                            <li><i class="fa-solid fa-caret-right"></i> Period: 2007 - 2021.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Achievements & Certifications Section -->
-        <section id="achievements" class="research-section">
-            <div class="container">
-                <div class="section-heading text-center">
-                    <span class="section-tag">Milestones & Recognition</span>
-                    <h2 class="section-title">Achievements & Certifications</h2>
-                    <p class="section-subtitle">Professional credentials, hackathon rankings, and competitive milestones</p>
-                </div>
-
-                <div class="research-grid">
-                    <div class="research-card glass-panel">
-                        <div class="research-card-icon"><i class="fa-solid fa-trophy"></i></div>
-                        <h3>Kaggle Rank 25</h3>
-                        <p>Secured 25th rank in Kaggle Diabetes Prediction challenge demonstrating strong predictive modeling skills.</p>
-                    </div>
-                    <div class="research-card glass-panel">
-                        <div class="research-card-icon"><i class="fa-solid fa-medal"></i></div>
-                        <h3>Global AI Hackathon 96th</h3>
-                        <p>Achieved 96th rank worldwide in the Elucidata Global AI Hackathon solving complex data challenges.</p>
-                    </div>
-                    <div class="research-card glass-panel">
-                        <div class="research-card-icon"><i class="fa-solid fa-certificate"></i></div>
-                        <h3>Microsoft AI for Beginners</h3>
-                        <p>Successfully completed professional certification in foundational Artificial Intelligence concepts by Microsoft.</p>
-                    </div>
-                    <div class="research-card glass-panel">
-                        <div class="research-card-icon"><i class="fa-solid fa-award"></i></div>
-                        <h3>NPTEL Python for Data Science</h3>
-                        <p>Certified by NPTEL in Python programming applied to data science algorithms and data structures.</p>
-                    </div>
-                    <div class="research-card glass-panel">
-                        <div class="research-card-icon"><i class="fa-solid fa-certificate"></i></div>
-                        <h3>IBM Potential Python</h3>
-                        <p>Earned professional programming credential from IBM validating core Python proficiency and problem solving.</p>
-                    </div>
-                    <div class="research-card glass-panel">
-                        <div class="research-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                        <h3>Academic Excellence (10 CGPA)</h3>
-                        <p>Achieved perfect 10 CGPA in Secondary School Certificate (SSC) demonstrating exceptional foundational discipline.</p>
-                    </div>
+                        <div class="edu-card glass-panel">
+                            <div class="edu-card-header">
+                                <div class="edu-title-group">
+                                    <span class="edu-status">Completed</span>
+                                    <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
+                                    <p class="edu-institution">
+                                        <i class="fa-solid fa-building-columns"></i>
+                                        Narayana High School
+                                        <span class="edu-sep">•</span>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Hyderabad, India
+                                    </p>
+                                </div>
+                                <div class="edu-badges">
+                                    <span class="edu-date-badge">
+                                        <i class="fa-regular fa-calendar"></i> 2007 – 2021
+                                    </span>
+                                    <span class="edu-score-badge edu-score-badge--emerald">
+                                        <i class="fa-solid fa-star"></i> CGPA: 10 / 10
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="edu-desc">
+                                Completed secondary school curriculum with a perfect score and distinctions across science, mathematics, and languages.
+                            </p>
+                            <div class="edu-tags">
+                                <span class="edu-tag">Mathematics</span>
+                                <span class="edu-tag">General Science</span>
+                                <span class="edu-tag">Languages</span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -631,7 +660,7 @@
                             <span class="github-avatar"><i class="fa-brands fa-github"></i></span>
                             <div>
                                 <h3>HarshithReddy123370</h3>
-                                <p><a href="https://github.com/HarshithReddy123370" target="_blank">github.com/HarshithReddy123370 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                                <p><a href="https://github.com/HarshithReddy123370" target="_blank" rel="noopener noreferrer">github.com/HarshithReddy123370 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
                             </div>
                         </div>
                         <div class="git-stats-pills">
@@ -676,34 +705,34 @@
                     <div class="achievement-card glass-panel">
                         <span class="ach-badge"><i class="fa-solid fa-trophy"></i></span>
                         <h3>Kaggle Diabetes Prediction</h3>
-                        <p>Ranked **25th** in Kaggle Diabetes Prediction Competition among all active model entries.</p>
+                        <p>Ranked <strong>25th</strong> in the Kaggle Diabetes Prediction Competition among active model entries.</p>
                     </div>
                     <div class="achievement-card glass-panel">
                         <span class="ach-badge"><i class="fa-solid fa-ranking-star"></i></span>
                         <h3>Global AI Hackathon 2025</h3>
-                        <p>Ranked **96th** on Kaggle in the Elucidata Global AI Hackathon event.</p>
+                        <p>Ranked <strong>96th</strong> on Kaggle in the Elucidata Global AI Hackathon event.</p>
                     </div>
 
                     <!-- Certifications -->
                     <div class="achievement-card glass-panel">
                         <span class="ach-badge"><i class="fa-solid fa-award"></i></span>
                         <h3>AI for Beginners – Microsoft</h3>
-                        <p>Certified in Microsoft AI introductory coursework on core machine learning concepts (Aug 2025).</p>
+                        <p>Certified in Microsoft AI introductory coursework covering core machine learning concepts (Aug 2025).</p>
                     </div>
                     <div class="achievement-card glass-panel">
                         <span class="ach-badge"><i class="fa-solid fa-certificate"></i></span>
                         <h3>Python for Data Science – NPTEL</h3>
-                        <p>Credential representing advanced Python statistics, NumPy, and Pandas manipulation strategies (Sept 2025).</p>
+                        <p>Credential covering Python statistics, NumPy, and Pandas data manipulation strategies (Sept 2025).</p>
                     </div>
                     <div class="achievement-card glass-panel">
-                        <span class="ach-badge"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <span class="ach-badge"><i class="fa-solid fa-certificate"></i></span>
                         <h3>Python for Data Science – IBM</h3>
                         <p>IBM Potential certification covering data cleaning, analytics libraries, and ML foundations (Jul 2025).</p>
                     </div>
                     <div class="achievement-card glass-panel">
-                        <span class="ach-badge"><i class="fa-solid fa-users"></i></span>
-                        <h3>Team Collaboration</h3>
-                        <p>Partnered in B.Tech engineering coursework to design relational database schemas and data scrapers.</p>
+                        <span class="ach-badge"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <h3>Academic Excellence (10 CGPA)</h3>
+                        <p>Achieved a perfect <strong>10 / 10 CGPA</strong> in Secondary School Certificate (SSC), demonstrating strong academic discipline.</p>
                     </div>
                 </div>
             </div>
@@ -733,7 +762,7 @@
                             </div>
                             <div class="collab-item">
                                 <span class="num">03</span>
-                                <div><h4>Machine Learning Models</h4><p>Training regression and classification models in Scikit-Learn.</p></div>
+                                <div><h4>Machine Learning Models</h4><p>Training regression and classification models in Scikit-learn.</p></div>
                             </div>
                             <div class="collab-item">
                                 <span class="num">04</span>
@@ -761,10 +790,10 @@
                             <h3>Ready to start?</h3>
                             <p>Have an idea, startup, research initiative, or project? Let's build it together.</p>
                             <div class="cta-collab-buttons">
-                                <button class="btn btn-gradient btn-lg btn-contact-trigger">
+                                <button type="button" class="btn btn-gradient btn-lg btn-contact-trigger">
                                     <i class="fa-solid fa-circle-play"></i> Get in Touch
                                 </button>
-                                <button class="btn btn-outline btn-lg btn-project-trigger">
+                                <button type="button" class="btn btn-outline btn-lg btn-project-trigger">
                                     <i class="fa-solid fa-rocket"></i> Plan a Project
                                 </button>
                             </div>
@@ -787,10 +816,10 @@
                     </a>
                     <p class="brand-subtext">Research. Innovate. Build. Impact.</p>
                     <div class="social-links-footer">
-                        <a href="https://github.com/HarshithReddy123370" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/chiluka-harshith-reddy-92502b32a/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://www.instagram.com/harshith.reddyc/?hl=en" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://substack.com/@harshithreddy147926" target="_blank" aria-label="Substack">
+                        <a href="https://github.com/HarshithReddy123370" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/chiluka-harshith-reddy-92502b32a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/harshith.reddyc/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://substack.com/@harshithreddy147926" target="_blank" rel="noopener noreferrer" aria-label="Substack">
                             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 14px; height: 14px; fill: currentColor; transform: translateY(-1px);">
                                 <path d="M22.539 8.242H1.46V5.406h21.079v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.079V0z"/>
                             </svg>
@@ -806,8 +835,8 @@
                     <a href="#research">Interests</a>
                     <a href="#skills">Skills</a>
                     <a href="#projects">Projects</a>
-                    <a href="#achievements">Achievements</a>
                     <a href="#education">Education</a>
+                    <a href="#achievements">Achievements</a>
                 </div>
 
                 <!-- Direct channels column -->
@@ -828,7 +857,7 @@
     <!-- Interactive Modal: Contact Me -->
     <div id="modal-contact" class="modal-overlay">
         <div class="modal-card">
-            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
             <div class="modal-header">
                 <h3>Contact Me</h3>
                 <p>Send a message regarding project collaborations, research, or roles.</p>
@@ -867,7 +896,7 @@
     <!-- Interactive Modal: Start a Project (Linked in layout triggers) -->
     <div id="modal-project" class="modal-overlay">
         <div class="modal-card">
-            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
             <div class="modal-header">
                 <h3>Start a Project</h3>
                 <p>Let's map out your project details to create a data analysis model or dashboard.</p>
@@ -919,8 +948,6 @@
             </form>
         </div>
     </div>
-
-    <!-- Meeting Modal Removed -->
 
     <!-- Custom Toast Notification System -->
     <div id="toast-container" class="toast-container"></div>
