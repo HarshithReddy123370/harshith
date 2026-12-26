@@ -160,7 +160,7 @@
                 
                 <div class="about-grid">
                     <!-- Bio Content -->
-                    <div class="about-content">
+                    <div class="about-content glass-panel">
                         <p class="bio-para highlight">
                             I am a motivated B.Tech AIML student at Narsimha Reddy Engineering College (CGPA: 6.5) aspiring to build a career as a Data Analyst. I have strong foundations in data analysis, statistics, and problem-solving.
                         </p>
@@ -171,34 +171,58 @@
                             As a quick learner with analytical thinking and the ability to collaborate effectively in team environments, I bridge the gap between AI foundations and practical data engineering.
                         </p>
                         <div class="motto-box">
-                            <span class="motto-label">Personal Motto:</span>
+                            <span class="motto-label">Personal Motto</span>
                             <span class="motto-text">Research. Innovate. Build. Impact.</span>
                         </div>
                     </div>
                     
-                    <!-- Personality Traits Grid -->
+                    <!-- Side Column: Traits + Quick Facts -->
                     <div class="traits-column">
-                        <h3 class="traits-title">Core Personality Traits</h3>
-                        <div class="traits-grid">
-                            <div class="trait-card glass-panel">
-                                <span class="trait-icon"><i class="fa-solid fa-chess-king"></i></span>
-                                <h4>Leadership</h4>
+                        <div class="traits-card-panel glass-panel">
+                            <h3 class="traits-title"><i class="fa-solid fa-star"></i> Core Personality Traits</h3>
+                            <div class="traits-grid">
+                                <div class="trait-card">
+                                    <span class="trait-icon"><i class="fa-solid fa-chess-king"></i></span>
+                                    <h4>Leadership</h4>
+                                </div>
+                                <div class="trait-card">
+                                    <span class="trait-icon"><i class="fa-solid fa-arrows-spin"></i></span>
+                                    <h4>Adaptability</h4>
+                                </div>
+                                <div class="trait-card">
+                                    <span class="trait-icon"><i class="fa-solid fa-network-wired"></i></span>
+                                    <h4>Networking</h4>
+                                </div>
+                                <div class="trait-card">
+                                    <span class="trait-icon"><i class="fa-solid fa-lightbulb"></i></span>
+                                    <h4>Problem-Solving</h4>
+                                </div>
+                                <div class="trait-card trait-card--wide">
+                                    <span class="trait-icon"><i class="fa-solid fa-users"></i></span>
+                                    <h4>Team Collaboration</h4>
+                                </div>
                             </div>
-                            <div class="trait-card glass-panel">
-                                <span class="trait-icon"><i class="fa-solid fa-arrows-spin"></i></span>
-                                <h4>Adaptability</h4>
-                            </div>
-                            <div class="trait-card glass-panel">
-                                <span class="trait-icon"><i class="fa-solid fa-network-wired"></i></span>
-                                <h4>Networking</h4>
-                            </div>
-                            <div class="trait-card glass-panel">
-                                <span class="trait-icon"><i class="fa-solid fa-lightbulb"></i></span>
-                                <h4>Problem-Solving</h4>
-                            </div>
-                            <div class="trait-card glass-panel">
-                                <span class="trait-icon"><i class="fa-solid fa-users"></i></span>
-                                <h4>Team Collaboration</h4>
+                        </div>
+
+                        <div class="quick-facts-panel glass-panel">
+                            <h3 class="traits-title"><i class="fa-solid fa-id-card"></i> At a Glance</h3>
+                            <div class="quick-facts-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Degree</span>
+                                    <span class="fact-value">B.Tech AIML</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Graduation</span>
+                                    <span class="fact-value">2027 (CGPA 6.5)</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Location</span>
+                                    <span class="fact-value">Hyderabad, India</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Focus</span>
+                                    <span class="fact-value">Data Analytics &amp; ML</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -314,15 +338,59 @@
                     </div>
                 </div>
 
-                <div class="skills-extra-tools glass-panel">
-                    <span class="skills-extra-label"><i class="fa-solid fa-database"></i> Databases &amp; BI Tools</span>
-                    <div class="skills-extra-pills">
-                        <span class="edu-tag">SQL</span>
-                        <span class="edu-tag">MySQL</span>
-                        <span class="edu-tag">Power BI</span>
-                        <span class="edu-tag">Git &amp; GitHub</span>
-                        <span class="edu-tag">Flask</span>
-                        <span class="edu-tag">OpenCV</span>
+                <div class="da-skills-grid">
+                    <div class="da-skill-card glass-panel">
+                        <div class="da-skill-header">
+                            <span class="da-skill-icon"><i class="fa-solid fa-database"></i></span>
+                            <div>
+                                <h3>SQL &amp; Databases</h3>
+                                <p>Querying &amp; relational data</p>
+                            </div>
+                        </div>
+                        <div class="skills-extra-pills">
+                            <span class="edu-tag">SQL</span>
+                            <span class="edu-tag">MySQL</span>
+                            <span class="edu-tag">Joins &amp; Subqueries</span>
+                            <span class="edu-tag">Aggregations</span>
+                            <span class="edu-tag">Window Functions</span>
+                            <span class="edu-tag">Database Design</span>
+                        </div>
+                    </div>
+
+                    <div class="da-skill-card glass-panel">
+                        <div class="da-skill-header">
+                            <span class="da-skill-icon da-skill-icon--violet"><i class="fa-solid fa-chart-pie"></i></span>
+                            <div>
+                                <h3>BI &amp; Spreadsheets</h3>
+                                <p>Dashboards &amp; reporting</p>
+                            </div>
+                        </div>
+                        <div class="skills-extra-pills">
+                            <span class="edu-tag">Power BI</span>
+                            <span class="edu-tag">DAX Basics</span>
+                            <span class="edu-tag">Microsoft Excel</span>
+                            <span class="edu-tag">Pivot Tables</span>
+                            <span class="edu-tag">KPI Reporting</span>
+                            <span class="edu-tag">Data Storytelling</span>
+                        </div>
+                    </div>
+
+                    <div class="da-skill-card glass-panel">
+                        <div class="da-skill-header">
+                            <span class="da-skill-icon da-skill-icon--emerald"><i class="fa-solid fa-square-root-variable"></i></span>
+                            <div>
+                                <h3>Statistics &amp; Tools</h3>
+                                <p>Analytical rigor &amp; workflow</p>
+                            </div>
+                        </div>
+                        <div class="skills-extra-pills">
+                            <span class="edu-tag">Descriptive Stats</span>
+                            <span class="edu-tag">Probability</span>
+                            <span class="edu-tag">Hypothesis Testing</span>
+                            <span class="edu-tag">Correlation Analysis</span>
+                            <span class="edu-tag">Git &amp; GitHub</span>
+                            <span class="edu-tag">Flask &amp; OpenCV</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -744,29 +812,73 @@
                 <div class="section-heading text-center">
                     <span class="section-tag">Let's Partner</span>
                     <h2 class="section-title">Let's Build Something Extraordinary</h2>
-                    <p class="section-subtitle">Collaborating with founders, startups, and researchers to scale ideas</p>
+                    <p class="section-subtitle">Open to Data Analyst roles, freelance analytics projects, and research partnerships</p>
                 </div>
 
                 <div class="collab-grid">
                     <!-- Column 1: Services Offered -->
                     <div class="collab-column glass-panel">
-                        <h3 class="collab-column-title"><i class="fa-solid fa-gear"></i> Services Offered</h3>
+                        <h3 class="collab-column-title"><i class="fa-solid fa-gear"></i> Data Analyst Services</h3>
                         <div class="collab-list">
                             <div class="collab-item">
                                 <span class="num">01</span>
-                                <div><h4>Exploratory Data Analysis</h4><p>Cleaning raw datasets, handling missing entries, finding correlations, and generating EDA reports using Pandas.</p></div>
+                                <div class="collab-item-body">
+                                    <h4>Exploratory Data Analysis (EDA)</h4>
+                                    <p>Profiling raw datasets, uncovering trends and correlations, and delivering clear analytical reports.</p>
+                                    <div class="collab-mini-tags">
+                                        <span>Pandas</span><span>NumPy</span><span>Jupyter</span>
+                                    </div>
+                                </div>
                             </div>
                             <div class="collab-item">
                                 <span class="num">02</span>
-                                <div><h4>Data Wrangling & Processing</h4><p>Using NumPy and Pandas for numerical operations, cleaning formats, and compiling visual reports.</p></div>
+                                <div class="collab-item-body">
+                                    <h4>SQL &amp; Database Analysis</h4>
+                                    <p>Writing structured queries, joins, and aggregations to extract business insights from relational databases.</p>
+                                    <div class="collab-mini-tags">
+                                        <span>SQL</span><span>MySQL</span><span>Schema Design</span>
+                                    </div>
+                                </div>
                             </div>
                             <div class="collab-item">
                                 <span class="num">03</span>
-                                <div><h4>Machine Learning Models</h4><p>Training regression and classification models in Scikit-learn.</p></div>
+                                <div class="collab-item-body">
+                                    <h4>Interactive Dashboards &amp; BI</h4>
+                                    <p>Building clean KPI dashboards and visual reports that translate complex metrics into clear decisions.</p>
+                                    <div class="collab-mini-tags">
+                                        <span>Power BI</span><span>Excel</span><span>Plotly</span>
+                                    </div>
+                                </div>
                             </div>
                             <div class="collab-item">
                                 <span class="num">04</span>
-                                <div><h4>Data-driven Problem Solving</h4><p>Converting metrics into clear insights to support decision-making pipelines for businesses using Python.</p></div>
+                                <div class="collab-item-body">
+                                    <h4>Data Cleaning &amp; Preparation</h4>
+                                    <p>Handling missing values, outliers, duplicates, and formatting issues to create analysis-ready datasets.</p>
+                                    <div class="collab-mini-tags">
+                                        <span>Python</span><span>ETL</span><span>Data Quality</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="collab-item">
+                                <span class="num">05</span>
+                                <div class="collab-item-body">
+                                    <h4>Statistical Analysis &amp; Insights</h4>
+                                    <p>Applying descriptive statistics, probability, and hypothesis testing to validate key assumptions.</p>
+                                    <div class="collab-mini-tags">
+                                        <span>Statistics</span><span>Hypothesis Testing</span><span>Seaborn</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="collab-item">
+                                <span class="num">06</span>
+                                <div class="collab-item-body">
+                                    <h4>Predictive Modeling &amp; Forecasting</h4>
+                                    <p>Training regression and classification models to forecast trends and support data-driven planning.</p>
+                                    <div class="collab-mini-tags">
+                                        <span>Scikit-learn</span><span>ML</span><span>Evaluation</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -776,19 +888,35 @@
                         <div class="pref-card-container glass-panel">
                             <h3><i class="fa-solid fa-sliders"></i> Work Preferences</h3>
                             <div class="pref-tag-list">
-                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Freelance Data Projects</span>
-                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Contract Work</span>
-                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Startup Collaborations</span>
-                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Research Partnerships</span>
-                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Remote Opportunities</span>
-                                <span class="pref-tag"><i class="fa-solid fa-circle"></i> Internship Roles</span>
+                                <span class="pref-tag"><i class="fa-solid fa-laptop-code"></i> Freelance Projects</span>
+                                <span class="pref-tag"><i class="fa-solid fa-user-graduate"></i> Internship &amp; Entry Roles</span>
+                                <span class="pref-tag"><i class="fa-solid fa-file-contract"></i> Contract Work</span>
+                                <span class="pref-tag"><i class="fa-solid fa-rocket"></i> Startup Collaborations</span>
+                                <span class="pref-tag"><i class="fa-solid fa-flask"></i> Research Partnerships</span>
+                                <span class="pref-tag"><i class="fa-solid fa-globe"></i> Remote Opportunities</span>
+                            </div>
+                        </div>
+
+                        <!-- Data Analyst Toolkit Summary -->
+                        <div class="collab-toolkit-card glass-panel">
+                            <h3><i class="fa-solid fa-toolbox"></i> Core Analytics Stack</h3>
+                            <p class="toolkit-sub">Key tools I use to clean, query, visualize, and model data.</p>
+                            <div class="skills-extra-pills">
+                                <span class="edu-tag">Python</span>
+                                <span class="edu-tag">SQL / MySQL</span>
+                                <span class="edu-tag">Excel</span>
+                                <span class="edu-tag">Power BI</span>
+                                <span class="edu-tag">Pandas</span>
+                                <span class="edu-tag">NumPy</span>
+                                <span class="edu-tag">Scikit-learn</span>
+                                <span class="edu-tag">Statistics</span>
                             </div>
                         </div>
 
                         <!-- CTA Box -->
                         <div class="collab-cta-box glass-panel">
                             <h3>Ready to start?</h3>
-                            <p>Have an idea, startup, research initiative, or project? Let's build it together.</p>
+                            <p>Have a dataset to analyze, dashboard to build, or Data Analyst role open? Let's connect and make it happen.</p>
                             <div class="cta-collab-buttons">
                                 <button type="button" class="btn btn-gradient btn-lg btn-contact-trigger">
                                     <i class="fa-solid fa-circle-play"></i> Get in Touch
